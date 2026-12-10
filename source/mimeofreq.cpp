@@ -16,12 +16,12 @@ using namespace daisy;
 using namespace daisy::seed;
 using namespace daisysp;
 
-// Potentiometer definitions
-#define POT_MIX   A0
-#define POT_FB    A1
-#define POT_TIME  A2
-#define POT_RATE  A3
-#define POT_DEPTH A4
+// Potentiometer definitions [Breadboard pin assignment <=> PCB pin assignment]
+#define POT_MIX   A2 // [A0 <=> A2]
+#define POT_FB    A3 // [A1 <=> A3]
+#define POT_TIME  A4 // [A2 <=> A4]
+#define POT_RATE  A0 // [A3 <=> A0]
+#define POT_DEPTH A1 // [A4 <=> A1]
 
 // Bypass switch definitions
 #define SWITCH_DEL D1
