@@ -4,8 +4,19 @@
 
 ## Brief Overview
 Mimeofreq is a digital delay + phaser combination guitar pedal driven by the Daisy Seed audio development module. It has various effect-blending controls, adjustable signal chain routing and aggressive noise attenuation, allowing you to create a vast array of surreal soundscapes.
-* 5 knobs (mix/feedback/time/rate/depth)
-* 1 signal chain toggle switch (phaser-into-delay; delay-into-phaser)
+* 5 knobs (mix/feedback/time/rate/depth).
+* 1 signal chain toggle switch (phaser-into-delay; delay-into-phaser).
 * 2 effect enabling foot switches, made to be spaced out in a 1590BB enclosure.
-* 2nd-order Sallen-Key low-pass filter input/output stages for anti-aliasing and post-codec noise attenuation. (Butterworth/Bessel configurable)
+* 2nd-order Sallen-Key low-pass filter input/output stages for anti-aliasing and post-codec noise attenuation (Butterworth/Bessel configurable).
 * +/- 3.52 dB gain staging to make greater use of ADC dynamic range.
+
+## Technical Breakdown
+Mimeofreq is designed for use with the Daisy Seed family of audio development modules, which apply the STM32H750 line of MCUs.
+
+The delay effect and control firmware is programmed directly in C++ using the [libDaisy](https://github.com/daisyaudio/libDaisy) library. The phaser effect is designed in Plugdata (a fork of Pure Data) which is compiled into C++ using the [Heavy Compiler Collection (hvcc)](https://github.com/Wasted-Audio/hvcc).
+
+The input/output stages that surround the Daisy Seed module address noise issues encountered with certain Seed revisions, such as the Rev7. The input anti-aliasing stage ideally has a cutoff frequency of ~19.8 kHz and a gain factor of 1.5 (+3.52 dB). The output post-codec noise attenuation stage ideally has a cutoff frequency of ~19.9 kHz and a gain factor of 0.667 (-3.52 dB), designed to remove the "hissing" noise from the PCM3060 audio codec. These stages are constructed with NP0/C0G or film capacitors in the audio signal path and X7R or electrolytic capacitors for all other regions (bulk, bypass, decoupling). MCP6022 op amps are utilized, supplied by the Seed's on-board LDO.
+
+The PCB design was based on the PedalPCB Terrarium layout.
+
+The overall pedal is powered using a 9V DC center-negative supply.
