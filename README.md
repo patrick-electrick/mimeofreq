@@ -15,8 +15,12 @@ Mimeofreq is designed for use with the Daisy Seed family of audio development mo
 
 The delay effect and control firmware is programmed directly in C++ using the [libDaisy](https://github.com/daisyaudio/libDaisy) library. The phaser effect is designed in Plugdata (a fork of Pure Data) which is compiled into C++ using the [Heavy Compiler Collection (hvcc)](https://github.com/Wasted-Audio/hvcc).
 
-The input/output stages that surround the Daisy Seed module address noise issues encountered with certain Seed revisions, such as the Rev7. The input anti-aliasing stage ideally has a cutoff frequency of ~19.8 kHz and a gain factor of 1.5 (+3.52 dB). The output post-codec noise attenuation stage ideally has a cutoff frequency of ~19.9 kHz and a gain factor of 0.667 (-3.52 dB), designed to remove the "hissing" noise from the PCM3060 audio codec. These stages are constructed with NP0/C0G or film capacitors in the audio signal path and X7R or electrolytic capacitors for all other regions (bulk, bypass, decoupling). MCP6022 op amps are utilized, supplied by the Seed's on-board LDO.
+The input/output stages that surround the Daisy Seed module address noise issues encountered with certain Seed revisions, such as the Rev7. 
+* The input anti-aliasing stage ideally has a cutoff frequency of ~19.8 kHz and a gain factor of 1.5 (+3.52 dB).
+* The output post-codec noise attenuation stage ideally has a cutoff frequency of ~19.9 kHz and a gain factor of 0.667 (-3.52 dB), designed to remove the "hissing" noise from the PCM3060 audio codec.
+* MCP6022 op amps are utilized, supplied by the Seed's on-board LDO.
+These stages are constructed with NP0/C0G or film capacitors in the audio signal path and X7R or electrolytic capacitors for all other regions (bulk, bypass, decoupling).
 
-The PCB design was based on the PedalPCB Terrarium layout.
+The PCB design is based on the PedalPCB Terrarium layout.
 
 The overall pedal is powered using a 9V DC center-negative supply.
