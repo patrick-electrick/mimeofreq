@@ -19,6 +19,7 @@ The input/output stages that surround the Daisy Seed module address noise issues
 * The input anti-aliasing stage ideally has a cutoff frequency of ~19.8 kHz and a gain factor of 1.5 (+3.52 dB).
 * The output post-codec noise attenuation stage ideally has a cutoff frequency of ~19.9 kHz and a gain factor of 0.667 (-3.52 dB), designed to remove the "hissing" noise from the PCM3060 audio codec.
 * MCP6022 op amps are utilized, supplied by the Seed's on-board LDO.
+
 These stages are constructed with NP0/C0G or film capacitors in the audio signal path and X7R or electrolytic capacitors for all other regions (bulk, bypass, decoupling).
 
 The PCB design is based on the PedalPCB Terrarium layout.
