@@ -1,8 +1,9 @@
 /** mimeofreq.cpp | Implementation file for overall Mimeofreq project.
  *  Author: Patrick Fay
  *  
- *  Copyright 2026 patrick-electrick
- *  MIT License
+ *  Copyright © 2026 patrick-electrick
+ *  GNU GPLv3 License
+ *  See LICENSE.md for full details
  */
 
 #include "daisysp.h"
