@@ -30,5 +30,12 @@ The PCB is 60mm x 60mm, 2 layers, and follows JLCPCB design rules. It is meant f
 
 Mimeofreq is powered using a 9V DC center-negative supply.
 
+## Additional Notes
+* PCB disclaimers:
+    * C5 and C6 label positions are mistakenly swapped. Please solder a 470 pF capacitor for label "C5" and a 1 nF capacitor for label "C6".
+    * LED labels are on the F.Silk layer instead of B.Silk, which may lead you to soldering the LEDs facing the wrong side. Solder the LEDs so that their face is up on the side opposite to the footprint.
+    * Potentiometers are slightly too close on the v1.0 PCB. You may need to bend the lower pair of pots' pins up by roughly a 10° angle.
+* The above will be fixed in release v1.1.
+
 ## License
 All software for this project is licensed under GNU GPLv3. See LICENSE.md for more information.
