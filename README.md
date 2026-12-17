@@ -10,6 +10,8 @@ Mimeofreq is a digital delay + phaser combination guitar pedal driven by the Dai
 * 2nd-order Sallen-Key low-pass filter input/output stages for anti-aliasing and post-codec noise attenuation (Butterworth/Bessel configurable).
 * +/- 3.52 dB gain staging to make greater use of ADC dynamic range.
 
+![pcba](./assets/photos/pcba_v1.0.png)
+
 ## Technical Breakdown
 Mimeofreq is designed for use with the Daisy Seed family of audio development modules, which apply the STM32H750 line of MCUs.
 
